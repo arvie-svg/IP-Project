@@ -1,0 +1,169 @@
+/* Basic styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: white;
+  color: black;
+}
+
+h1, h2 {
+  color: #24453a;
+}
+
+/* Header and menu */
+header {
+  background-color: #24453a;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.logo {
+  font-size: 28px;
+  margin: 5px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+}
+
+nav a:hover,
+nav a.active {
+  color: yellow;
+}
+
+main {
+  padding: 20px;
+}
+
+.welcome {
+  background-color: #eeeeee;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Book cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+}
+
+.card:hover {
+  box-shadow: 0 0 8px gray;
+}
+
+.card img {
+  width: 120px;
+}
+
+.small {
+  font-size: 14px;
+}
+
+/* Buttons */
+.button,
+button {
+  background-color: #24453a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+.button:hover,
+button:hover {
+  background-color: #b5532f;
+}
+
+/* Table */
+.table-box {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+}
+
+th {
+  background-color: #dddddd;
+}
+
+/* Reviews */
+.review {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-bottom: 1px solid gray;
+  padding: 15px 0;
+}
+
+.review img {
+  width: 120px;
+  height: 180px;
+}
+
+.review div {
+  flex: 1;
+  min-width: 200px;
+}
+
+.stars {
+  color: orange;
+  font-size: 20px;
+}
+
+/* Form */
+form {
+  max-width: 400px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+fieldset {
+  margin-top: 10px;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #24453a;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
