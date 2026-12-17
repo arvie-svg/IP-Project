@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback | The Book Nook</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <p class="logo">The Book Nook</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="about.html">About</a>
+      <a href="feedback.html" class="active">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Reader feedback</h1>
+    <p>Tell us what you think. This is a demonstration form, so answers are not saved.</p>
+
+    <form action="feedback.html" method="get">
+      <label for="name">Your name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+
+      <label for="genre">Favourite genre</label>
+      <select id="genre" name="genre">
+        <option>Classic</option>
+        <option>Mystery</option>
+        <option>Science Fiction</option>
+      </select>
+
+      <fieldset>
+        <legend>How do you rate our website?</legend>
+        <label><input type="radio" name="rating" value="good" checked> Good</label>
+        <label><input type="radio" name="rating" value="average"> Average</label>
+        <label><input type="radio" name="rating" value="poor"> Poor</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>What did you like?</legend>
+        <label><input type="checkbox" name="liked" value="design"> Design</label>
+        <label><input type="checkbox" name="liked" value="books"> Book choices</label>
+        <label><input type="checkbox" name="liked" value="reviews"> Reviews</label>
+      </fieldset>
+
+      <label for="comments">Comments</label>
+      <textarea id="comments" name="comments" rows="4"></textarea>
+
+      <div class="buttons">
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 The Book Nook. A student project made with HTML and CSS.</p>
+  </footer>
+</body>
+</html>
